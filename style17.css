@@ -1,0 +1,19 @@
+#titolo{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+#testo{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+#bottone{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.art{
+    border: 2px solid black;
+    min-height: 20px;
+    background-color: lightgreen;
+    margin-bottom: 5px;
+}
